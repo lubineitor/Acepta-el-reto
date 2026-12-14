@@ -98,7 +98,7 @@ Estas soluciones representan distintos tipos de problemas y técnicas presentes 
 |---:|---|---|---|
 | 100 | [Constante de Kaprekar](https://www.aceptaelreto.com/problem/statement.php?id=100) | Simulación y manipulación numérica | [`Java`](soluciones/aceptados/ConstanteDeKaprekar_100.java) |
 | 107 | [Aproximación de Gauss](https://www.aceptaelreto.com/problem/statement.php?id=107) | Teoría de números y precálculo | [`Java`](soluciones/aceptados/AproximacionDeGauss_107.java) |
-| 141 | [Paréntesis balanceados](https://www.aceptaelreto.com/problem/statement.php?id=141) | Validación de secuencias | [`Java`](soluciones/aceptados/ParéntesisBalenceados_141.java) |
+| 141 | [Paréntesis balanceados](https://www.aceptaelreto.com/problem/statement.php?id=141) | Validación de secuencias | [`Java`](soluciones/aceptados/ParentesisBalanceados_141.java) |
 | 176 | [Campo de Minas](https://www.aceptaelreto.com/problem/statement.php?id=176) | Matrices y recorrido de vecinos | [`Java`](soluciones/aceptados/CampoDeMinas_176.java) |
 | 300 | [Palabras Pentavocálicas](https://www.aceptaelreto.com/problem/statement.php?id=300) | Procesamiento de cadenas | [`Java`](soluciones/aceptados/PalabrasPentavocalicas_300.java) |
 | 600 | [Puntos de Silla](https://www.aceptaelreto.com/problem/statement.php?id=600) | Arrays y matrices | [`Java`](soluciones/aceptados/PuntosDeSilla_600.java) |
@@ -120,7 +120,7 @@ Se conservan porque permiten comparar distintas formas de llegar a una solución
 | 300 | Palabras Pentavocálicas | [`Solución 1`](soluciones/aceptados/PalabrasPentavocalicas_300.java) · [`Solución 2`](soluciones/aceptados/PalabrasPentavocalicas2_300.java) |
 | 523 | Aburrimiento Autopista | [`Solución 1`](soluciones/aceptados/AburrimientoAutopista_523.java) · [`Solución 2`](soluciones/aceptados/AburrimientoAutopista2_523.java) · [`Solución 3`](soluciones/aceptados/AburrimientoAutopista3_523.java) |
 | 600 | Puntos de Silla | [`Solución 1`](soluciones/aceptados/PuntosDeSilla_600.java) · [`Solución 2`](soluciones/aceptados/PuntosDeSilla2_600.java) |
-| 611 | Conan Doyle y Sean Connery | [`Solución 1`](soluciones/aceptados/ConanDoyleyySeanConnery_611.java) · [`Solución 2`](soluciones/aceptados/ConanDoyleySeanConneryVectores_611.java) |
+| 611 | Conan Doyle y Sean Connery | [`Solución 1`](soluciones/aceptados/ConanDoyleyYSeanConnery_611.java) · [`Solución 2`](soluciones/aceptados/ConanDoyleYSeanConneryVectores_611.java) |
 
 ---
 
@@ -153,7 +153,7 @@ Se conservan porque permiten comparar distintas formas de llegar a una solución
 | 123 | [Conjugar verbos](https://www.aceptaelreto.com/problem/statement.php?id=123) | [`ConjugarVerbos_123.java`](soluciones/aceptados/ConjugarVerbos_123.java) |
 | 125 | [Números vampiro](https://www.aceptaelreto.com/problem/statement.php?id=125) | [`NumerosVampiro_125.java`](soluciones/aceptados/NumerosVampiro_125.java) |
 | 126 | [Divisores del Factorial](https://www.aceptaelreto.com/problem/statement.php?id=126) | [`DivisoresDelFactorial_126.java`](soluciones/aceptados/DivisoresDelFactorial_126.java) |
-| 128 | [Florencia](https://www.aceptaelreto.com/problem/statement.php?id=128) | [`Florencia_128 .java`](soluciones/aceptados/Florencia_128.java) |
+| 128 | [Florencia](https://www.aceptaelreto.com/problem/statement.php?id=128) | [`Florencia_128.java`](soluciones/aceptados/Florencia_128.java) |
 | 130 | [Mejor...Imposible](https://www.aceptaelreto.com/problem/statement.php?id=130) | [`MejorImposible_130.java`](soluciones/aceptados/MejorImposible_130.java) |
 | 131 | [Llenando piscinas](https://www.aceptaelreto.com/problem/statement.php?id=131) | [`LlenandoPiscinas_131.java`](soluciones/aceptados/LlenandoPiscinas_131.java) |
 | 131 | [Llenando piscinas](https://www.aceptaelreto.com/problem/statement.php?id=131) | [`LlenandoPiscinas2_131.java`](soluciones/aceptados/LlenandoPiscinas2_131.java) |
@@ -162,7 +162,7 @@ Se conservan porque permiten comparar distintas formas de llegar a una solución
 | 137 | [Hundir la flota](https://www.aceptaelreto.com/problem/statement.php?id=137) | [`HundirLaFlota_137.java`](soluciones/aceptados/HundirLaFlota_137.java) |
 | 139 | [Números Cubifinitos](https://www.aceptaelreto.com/problem/statement.php?id=139) | [`NumerosCubifinitos_139.java`](soluciones/aceptados/NumerosCubifinitos_139.java) |
 | 140 | [Suma de dígitos](https://www.aceptaelreto.com/problem/statement.php?id=140) | [`SumaDeDigitos_140.java`](soluciones/aceptados/SumaDeDigitos_140.java) |
-| 141 | [Paréntesis balanceados](https://www.aceptaelreto.com/problem/statement.php?id=141) | [`ParéntesisBalenceados_141.java`](soluciones/aceptados/ParéntesisBalenceados_141.java) |
+| 141 | [Paréntesis balanceados](https://www.aceptaelreto.com/problem/statement.php?id=141) | [`ParentesisBalanceados_141.java`](soluciones/aceptados/ParentesisBalanceados_141.java) |
 | 144 | [Teclado Estropeado](https://www.aceptaelreto.com/problem/statement.php?id=144) | [`TecladoEstropeado_144.java`](soluciones/aceptados/TecladoEstropeado_144.java) |
 | 144 | [Teclado Estropeado](https://www.aceptaelreto.com/problem/statement.php?id=144) | [`TecladoEstropeado2_144.java`](soluciones/aceptados/TecladoEstropeado2_144.java) |
 | 149 | [San Fermines](https://www.aceptaelreto.com/problem/statement.php?id=149) | [`SanFermines_149.java`](soluciones/aceptados/SanFermines_149.java) |
@@ -181,7 +181,6 @@ Se conservan porque permiten comparar distintas formas de llegar a una solución
 | 186 | [Y el ganador es...](https://www.aceptaelreto.com/problem/statement.php?id=186) | [`YElGanadorEs_186.java`](soluciones/aceptados/YElGanadorEs_186.java) |
 | 191 | [Los problemas de ser rico](https://www.aceptaelreto.com/problem/statement.php?id=191) | [`LosProblemasDeSerRico_191.java`](soluciones/aceptados/LosProblemasDeSerRico_191.java) |
 | 192 | [Por 3 o más 5](https://www.aceptaelreto.com/problem/statement.php?id=192) | [`Por3OMas5_192.java`](soluciones/aceptados/Por3OMas5_192.java) |
-| 200 | [Colores](https://www.aceptaelreto.com/problem/statement.php?id=200) | [`Colores_200.java`](soluciones/aceptados/Colores_200.java) |
 | 201 | [Natalidad](https://www.aceptaelreto.com/problem/statement.php?id=201) | [`Natalidad_201.java`](soluciones/aceptados/Natalidad_201.java) |
 | 222 | [Serie de potencias](https://www.aceptaelreto.com/problem/statement.php?id=222) | [`SerieDePotencias_222.java`](soluciones/aceptados/SerieDePotencias_222.java) |
 | 225 | [El Otro Hijo de Bonacci](https://www.aceptaelreto.com/problem/statement.php?id=225) | [`ElOtroHijoDeBonacci_225.java`](soluciones/aceptados/ElOtroHijoDeBonacci_225.java) |
@@ -194,10 +193,9 @@ Se conservan porque permiten comparar distintas formas de llegar a una solución
 | 344 | [Conectando cables](https://www.aceptaelreto.com/problem/statement.php?id=344) | [`ConectandoCables_344.java`](soluciones/aceptados/ConectandoCables_344.java) |
 | 362 | [El día de Navidad](https://www.aceptaelreto.com/problem/statement.php?id=362) | [`ElDiaDeNavidad_362.java`](soluciones/aceptados/ElDiaDeNavidad_362.java) |
 | 368 | [Cociendo Huevos](https://www.aceptaelreto.com/problem/statement.php?id=368) | [`CociendoHuevos_368.java`](soluciones/aceptados/CociendoHuevos_368.java) |
-| 370 | [Estación de tren](https://www.aceptaelreto.com/problem/statement.php?id=370) | [`EstacionDeTren_370.java`](soluciones/aceptados/EstacionDeTren_370.java) |
 | 402 | [Las Dimensiones Del Puzzle](https://www.aceptaelreto.com/problem/statement.php?id=402) | [`LasDimensionesDelPuzzle_402.java`](soluciones/aceptados/LasDimensionesDelPuzzle_402.java) |
 | 403 | [En campos de fútbol](https://www.aceptaelreto.com/problem/statement.php?id=403) | [`EnCamposDeFutbol_403.java`](soluciones/aceptados/EnCamposDeFutbol_403.java) |
-| 416 | [Michael J. Fox y el Pato Donald](https://www.aceptaelreto.com/problem/statement.php?id=416) | [`MichaelJFoxyelPatoDonald_416.java`](soluciones/aceptados/MichaelJFoxyelPatoDonald_416.java) |
+| 416 | [Michael J. Fox y el Pato Donald](https://www.aceptaelreto.com/problem/statement.php?id=416) | [`MichaelJFoxYElPatoDonald_416.java`](soluciones/aceptados/MichaelJFoxYElPatoDonald_416.java) |
 | 421 | [Hamburguesquín](https://www.aceptaelreto.com/problem/statement.php?id=421) | [`Hamburguesquin_421.java`](soluciones/aceptados/Hamburguesquin_421.java) |
 | 429 | [Organizando Hangares](https://www.aceptaelreto.com/problem/statement.php?id=429) | [`OrganizandoHangares_429.java`](soluciones/aceptados/OrganizandoHangares_429.java) |
 | 438 | [Esgritura](https://www.aceptaelreto.com/problem/statement.php?id=438) | [`Esgritura_438.java`](soluciones/aceptados/Esgritura_438.java) |
@@ -212,7 +210,7 @@ Se conservan porque permiten comparar distintas formas de llegar a una solución
 | 523 | [Aburrimiento Autopista](https://www.aceptaelreto.com/problem/statement.php?id=523) | [`AburrimientoAutopista_523.java`](soluciones/aceptados/AburrimientoAutopista_523.java) |
 | 523 | [Aburrimiento Autopista](https://www.aceptaelreto.com/problem/statement.php?id=523) | [`AburrimientoAutopista2_523.java`](soluciones/aceptados/AburrimientoAutopista2_523.java) |
 | 523 | [Aburrimiento Autopista](https://www.aceptaelreto.com/problem/statement.php?id=523) | [`AburrimientoAutopista3_523.java`](soluciones/aceptados/AburrimientoAutopista3_523.java) |
-| 529 | [Login, logout](https://www.aceptaelreto.com/problem/statement.php?id=529) | [`Loginlogout_529.java`](soluciones/aceptados/Loginlogout_529.java) |
+| 529 | [Login, logout](https://www.aceptaelreto.com/problem/statement.php?id=529) | [`LoginLogout_529.java`](soluciones/aceptados/LoginLogout_529.java) |
 | 540 | [Por el hueco de la escalera](https://www.aceptaelreto.com/problem/statement.php?id=540) | [`PorElHuecoDeLaEscalera_540.java`](soluciones/aceptados/PorElHuecoDeLaEscalera_540.java) |
 | 558 | [Camel Casi](https://www.aceptaelreto.com/problem/statement.php?id=558) | [`CamelCasi_558.java`](soluciones/aceptados/CamelCasi_558.java) |
 | 582 | [¡Son los cuartos!](https://www.aceptaelreto.com/problem/statement.php?id=582) | [`SonLosCuartos_582.java`](soluciones/aceptados/SonLosCuartos_582.java) |
@@ -220,14 +218,14 @@ Se conservan porque permiten comparar distintas formas de llegar a una solución
 | 599 | [Pepe Casanova](https://www.aceptaelreto.com/problem/statement.php?id=599) | [`PepeCasanova_599.java`](soluciones/aceptados/PepeCasanova_599.java) |
 | 600 | [Puntos De Silla](https://www.aceptaelreto.com/problem/statement.php?id=600) | [`PuntosDeSilla_600.java`](soluciones/aceptados/PuntosDeSilla_600.java) |
 | 600 | [Puntos De Silla](https://www.aceptaelreto.com/problem/statement.php?id=600) | [`PuntosDeSilla2_600.java`](soluciones/aceptados/PuntosDeSilla2_600.java) |
-| 611 | [Conan Doyle y Sean Connery](https://www.aceptaelreto.com/problem/statement.php?id=611) | [`ConanDoyleyySeanConnery_611.java`](soluciones/aceptados/ConanDoyleyySeanConnery_611.java) |
-| 611 | [Conan Doyle y Sean Connery](https://www.aceptaelreto.com/problem/statement.php?id=611) | [`ConanDoyleySeanConneryVectores_611.java`](soluciones/aceptados/ConanDoyleySeanConneryVectores_611.java) |
+| 611 | [Conan Doyle y Sean Connery](https://www.aceptaelreto.com/problem/statement.php?id=611) | [`ConanDoyleyYSeanConnery_611.java`](soluciones/aceptados/ConanDoyleyYSeanConnery_611.java) |
+| 611 | [Conan Doyle y Sean Connery](https://www.aceptaelreto.com/problem/statement.php?id=611) | [`ConanDoyleYSeanConneryVectores_611.java`](soluciones/aceptados/ConanDoyleYSeanConneryVectores_611.java) |
 | 641 | [Incidencia Acumulada](https://www.aceptaelreto.com/problem/statement.php?id=641) | [`IncidenciaAcumulada_641.java`](soluciones/aceptados/IncidenciaAcumulada_641.java) |
 | 653 | [RunnersApp](https://www.aceptaelreto.com/problem/statement.php?id=653) | [`RunnersApp_653.java`](soluciones/aceptados/RunnersApp_653.java) |
 | 663 | [Contando desde el cero](https://www.aceptaelreto.com/problem/statement.php?id=663) | [`ContandoDesdeElCero_663.java`](soluciones/aceptados/ContandoDesdeElCero_663.java) |
 | 667 | [Pipos](https://www.aceptaelreto.com/problem/statement.php?id=667) | [`Pipos_667.java`](soluciones/aceptados/Pipos_667.java) |
-| 673 | [Pipos](https://www.aceptaelreto.com/problem/statement.php?id=673) | [`AdornosEquilibrados_673.java`](soluciones/aceptados/AdornosEquilibrados_673.java) |
-| 674 | [Pipos](https://www.aceptaelreto.com/problem/statement.php?id=674) | [`VeinticincoAnosDespues_674.java`](soluciones/aceptados/VeinticincoAnosDespues_674.java) |
+| 673 | [Adornos equilibrados](https://www.aceptaelreto.com/problem/statement.php?id=673) | [`AdornosEquilibrados_673.java`](soluciones/aceptados/AdornosEquilibrados_673.java) |
+| 674 | [25 años después](https://www.aceptaelreto.com/problem/statement.php?id=674) | [`VeinticincoAnosDespues_674.java`](soluciones/aceptados/VeinticincoAnosDespues_674.java) |
 | 688 | [Evitando tropiezos](https://www.aceptaelreto.com/problem/statement.php?id=688) | [`EvitandoTropiezos_688.java`](soluciones/aceptados/EvitandoTropiezos_688.java) |
 | 725 | [Las luces en el río](https://www.aceptaelreto.com/problem/statement.php?id=725) | [`LasLucesEnElRio_725.java`](soluciones/aceptados/LasLucesEnElRio_725.java) |
 | 738 | [Torfiles](https://www.aceptaelreto.com/problem/statement.php?id=738) | [`Torfiles_738.java`](soluciones/aceptados/Torfiles_738.java) |
