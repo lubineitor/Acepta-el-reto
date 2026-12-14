@@ -1,20 +1,64 @@
+<div align="center">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="100" alt="Java">
+
 # Acepta el Reto — Java Solutions
 
-Colección de soluciones en **Java** para problemas del juez online [Acepta el Reto](https://www.aceptaelreto.com/).
+**Algorithms · Data Structures · Competitive Programming**
 
-Este repositorio recoge ejercicios resueltos para practicar y profundizar en:
+Colección de soluciones en Java para problemas del juez online Acepta el Reto.
 
-- Algoritmos
-- Estructuras de datos
-- Matemáticas y teoría de números
-- Strings
-- Arrays y matrices
-- Simulación
-- Optimización temporal y espacial
-- Resolución de problemas
-- Programación competitiva con Java
+![Java](https://img.shields.io/badge/Java-8-E76F00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Accepted](https://img.shields.io/badge/Soluciones-106-238636?style=for-the-badge)
+![Problems](https://img.shields.io/badge/Problemas-98-2563EB?style=for-the-badge)
+![Attempts](https://img.shields.io/badge/Intentos-10-D97706?style=for-the-badge)
 
-Además de las soluciones aceptadas, se conservan algunos intentos anteriores con estados como `TLE`, `MLE` o `CE`, ya que forman parte del proceso de análisis, depuración y optimización.
+![Algorithms](https://img.shields.io/badge/Algorithms-334155?style=flat-square)
+![Data Structures](https://img.shields.io/badge/Data%20Structures-334155?style=flat-square)
+![Competitive Programming](https://img.shields.io/badge/Competitive%20Programming-334155?style=flat-square)
+
+[Estadísticas](#estadísticas) ·
+[Organización](#organización-del-repositorio) ·
+[Destacadas](#soluciones-destacadas) ·
+[Variantes](#variantes-aceptadas) ·
+[Aceptadas](#soluciones-aceptadas) ·
+[Intentos](#intentos-conservados) ·
+[Ejecución](#ejecución)
+
+</div>
+
+---
+
+## Sobre el proyecto
+
+Colección de soluciones en **Java** para problemas del juez online
+[Acepta el Reto](https://www.aceptaelreto.com/).
+
+El repositorio está orientado al aprendizaje y la práctica de
+algoritmos, estructuras de datos, optimización temporal y espacial
+y programación competitiva.
+
+Además de las soluciones aceptadas, se conservan implementaciones
+anteriores que forman parte del proceso de análisis, depuración
+y optimización.
+
+---
+
+## Estadísticas
+
+<div align="center">
+
+| Soluciones aceptadas | Problemas distintos | Intentos | Archivos Java |
+|:---:|:---:|:---:|:---:|
+| **106** | **98** | **10** | **116** |
+
+![Accepted](https://img.shields.io/badge/Implementaciones%20aceptadas-91.4%25-238636?style=for-the-badge)
+![Attempts](https://img.shields.io/badge/Intentos%20conservados-8.6%25-D97706?style=for-the-badge)
+
+</div>
+
+> Las estadísticas representan los archivos almacenados en el
+> repositorio, no la tasa de aceptación de envíos en el juez online.
 
 ---
 
@@ -22,27 +66,21 @@ Además de las soluciones aceptadas, se conservan algunos intentos anteriores co
 
 Las implementaciones están separadas según el resultado obtenido en el juez:
 
-```text
-Acepta-el-reto/
-│
-├── soluciones/
-│   │
-│   ├── aceptados/
-│   │   ├── ConstanteDeKaprekar_100.java
-│   │   ├── AproximacionDeGauss_107.java
-│   │   ├── ...
-│   │   ├── LlenandoPiscinas_131.java
-│   │   ├── LlenandoPiscinas2_131.java
-│   │   └── ...
-│   │
-│   └── intentos/
-│       ├── AvituallamientoEnLasEtapasCiclistasMLE_122.java
-│       ├── SanFerminesMLE_149.java
-│       ├── HamburguesquinCE_421.java
-│       ├── HamburguesquinTLE_421.java
-│       └── ...
-│
-└── README.md
+```mermaid
+flowchart TD
+    A["Acepta el Reto · Java"] --> B["Aceptados · 106"]
+    A --> C["Intentos · 10"]
+
+    B --> D["Soluciones originales"]
+    B --> E["Implementaciones alternativas"]
+
+    C --> F["TLE"]
+    C --> G["MLE"]
+    C --> H["CE"]
+
+    style A fill:#e76f00,color:#ffffff,stroke:#e76f00
+    style B fill:#238636,color:#ffffff,stroke:#238636
+    style C fill:#d97706,color:#ffffff,stroke:#d97706
 ```
 
 ### `soluciones/aceptados`
@@ -92,17 +130,19 @@ Java
 
 ## Soluciones destacadas
 
-Estas soluciones representan distintos tipos de problemas y técnicas presentes en el repositorio.
+Una selección de implementaciones que representan diferentes
+técnicas de resolución de problemas en Java.
 
-| ID | Problema | Área | Código |
-|---:|---|---|---|
-| 100 | [Constante de Kaprekar](https://www.aceptaelreto.com/problem/statement.php?id=100) | Simulación y manipulación numérica | [`Java`](soluciones/aceptados/ConstanteDeKaprekar_100.java) |
-| 107 | [Aproximación de Gauss](https://www.aceptaelreto.com/problem/statement.php?id=107) | Teoría de números y precálculo | [`Java`](soluciones/aceptados/AproximacionDeGauss_107.java) |
-| 141 | [Paréntesis balanceados](https://www.aceptaelreto.com/problem/statement.php?id=141) | Validación de secuencias | [`Java`](soluciones/aceptados/ParentesisBalanceados_141.java) |
-| 176 | [Campo de Minas](https://www.aceptaelreto.com/problem/statement.php?id=176) | Matrices y recorrido de vecinos | [`Java`](soluciones/aceptados/CampoDeMinas_176.java) |
-| 300 | [Palabras Pentavocálicas](https://www.aceptaelreto.com/problem/statement.php?id=300) | Procesamiento de cadenas | [`Java`](soluciones/aceptados/PalabrasPentavocalicas_300.java) |
-| 600 | [Puntos de Silla](https://www.aceptaelreto.com/problem/statement.php?id=600) | Arrays y matrices | [`Java`](soluciones/aceptados/PuntosDeSilla_600.java) |
-| 754 | [Palíndromos ocultos](https://www.aceptaelreto.com/problem/statement.php?id=754) | Strings | [`Java`](soluciones/aceptados/PalindromosOcultos_754.java) |
+| Problema | Técnica principal | Implementación |
+|---|---|:---:|
+| [100 · Constante de Kaprekar](https://www.aceptaelreto.com/problem/statement.php?id=100) | Simulación y ordenación | [Ver código](soluciones/aceptados/ConstanteDeKaprekar_100.java) |
+| [107 · Aproximación de Gauss](https://www.aceptaelreto.com/problem/statement.php?id=107) | Criba de Eratóstenes y precálculo | [Ver código](soluciones/aceptados/AproximacionDeGauss_107.java) |
+| [176 · Campo de Minas](https://www.aceptaelreto.com/problem/statement.php?id=176) | Matrices y recorrido de vecinos | [Ver código](soluciones/aceptados/CampoDeMinas_176.java) |
+| [300 · Palabras Pentavocálicas](https://www.aceptaelreto.com/problem/statement.php?id=300) | Procesamiento de cadenas | [Ver código](soluciones/aceptados/PalabrasPentavocalicas_300.java) |
+| [600 · Puntos de Silla](https://www.aceptaelreto.com/problem/statement.php?id=600) | Recorrido y búsqueda en matrices | [Ver código](soluciones/aceptados/PuntosDeSilla_600.java) |
+| [754 · Palíndromos ocultos](https://www.aceptaelreto.com/problem/statement.php?id=754) | Conteo de frecuencias | [Ver código](soluciones/aceptados/PalindromosOcultos_754.java) |
+
+[Consultar todas las soluciones](#soluciones-aceptadas)
 
 ---
 
@@ -124,7 +164,13 @@ Se conservan porque permiten comparar distintas formas de llegar a una solución
 
 ---
 
-# Soluciones aceptadas
+## Soluciones aceptadas
+
+El repositorio contiene **106 implementaciones clasificadas como
+aceptadas**, correspondientes a **98 problemas diferentes**.
+
+<details>
+<summary><strong>Consultar todas las soluciones aceptadas</strong></summary>
 
 | ID | Problema | Solución |
 |---:|---|---|
@@ -235,6 +281,7 @@ Se conservan porque permiten comparar distintas formas de llegar a una solución
 | 782 | [El abuelo centenario](https://www.aceptaelreto.com/problem/statement.php?id=782) | [`ElAbueloCentenario_782.java`](soluciones/aceptados/ElAbueloCentenario_782.java) |
 | 800 | [Travesuras en el hotel de Hilbert](https://www.aceptaelreto.com/problem/statement.php?id=800) | [`TravesurasEnElHotelDeHilbert_800.java`](soluciones/aceptados/TravesurasEnElHotelDeHilbert_800.java) |
 
+</details>
 ---
 
 # Intentos conservados
@@ -242,6 +289,9 @@ Se conservan porque permiten comparar distintas formas de llegar a una solución
 Estos archivos representan implementaciones anteriores que no fueron aceptadas por el juez.
 
 Se conservan para mostrar parte del proceso de resolución, depuración y optimización.
+
+<details>
+<summary><strong>Consultar los 10 intentos conservados</strong></summary>
 
 | ID | Problema | Estado | Implementación |
 |---:|---|:---:|---|
@@ -256,14 +306,16 @@ Se conservan para mostrar parte del proceso de resolución, depuración y optimi
 | 688 | [Evitando tropiezos](https://www.aceptaelreto.com/problem/statement.php?id=688) | `MLE` | [`EvitandoTropiezosMLE_688.java`](soluciones/intentos/EvitandoTropiezosMLE_688.java) |
 | 782 | [El abuelo centenario](https://www.aceptaelreto.com/problem/statement.php?id=782) | `TLE` | [`ElAbueloCentenarioTLE_782.java`](soluciones/intentos/ElAbueloCentenarioTLE_782.java) |
 
+</details>
+
 ### Significado de los estados
 
-| Estado | Significado |
-|:---:|---|
-| `AC` | Accepted |
-| `TLE` | Time Limit Exceeded |
-| `MLE` | Memory Limit Exceeded |
-| `CE` | Compilation Error |
+| Estado | Resultado | Descripción |
+|:---:|---|---|
+| ![AC](https://img.shields.io/badge/AC-Accepted-238636) | Accepted | Solución aceptada |
+| ![TLE](https://img.shields.io/badge/TLE-Time%20Limit-D97706) | Time Limit Exceeded | Tiempo límite excedido |
+| ![MLE](https://img.shields.io/badge/MLE-Memory%20Limit-2563EB) | Memory Limit Exceeded | Memoria límite excedida |
+| ![CE](https://img.shields.io/badge/CE-Compilation%20Error-DC2626) | Compilation Error | Error de compilación |
 
 Una implementación puede ser conceptualmente válida y, aun así, superar los límites de tiempo o memoria establecidos por el juez.
 
@@ -324,10 +376,26 @@ Este repositorio contiene mis propias implementaciones y enlaza a los problemas 
 
 ## Autor
 
-**Rubén Teijeiro**
+<div align="center">
 
-- GitHub: [@lubineitor](https://github.com/lubineitor)
-- LinkedIn: [Rubén Teijeiro](https://www.linkedin.com/in/rubenteijeiro/)
+### Rubén Teijeiro
+
+**Java Full Stack Developer | Application Security | Secure Coding**
+
+[![GitHub](https://img.shields.io/badge/GitHub-lubineitor-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lubineitor)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rubén%20Teijeiro-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rubenteijeiro/)
+
+</div>
+
+---
+
+<div align="center">
+
+**JAVA · ALGORITHMS · DATA STRUCTURES · PROBLEM SOLVING**
+
+[Volver arriba](#acepta-el-reto--java-solutions)
+
+</div>
 
 ---
 
