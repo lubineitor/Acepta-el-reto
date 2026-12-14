@@ -23,7 +23,8 @@ Colección de soluciones en Java para problemas del juez online Acepta el Reto.
 [Variantes](#variantes-aceptadas) ·
 [Aceptadas](#soluciones-aceptadas) ·
 [Intentos](#intentos-conservados) ·
-[Ejecución](#ejecución)
+[Ejecución](#ejecución) ·
+[Autor](#autor)
 
 </div>
 
@@ -48,17 +49,13 @@ y optimización.
 
 <div align="center">
 
-| Soluciones aceptadas | Problemas distintos | Intentos | Archivos Java |
+| Implementaciones aceptadas | Problemas distintos | Intentos conservados | Archivos Java |
 |:---:|:---:|:---:|:---:|
 | **106** | **98** | **10** | **116** |
 
-![Accepted](https://img.shields.io/badge/Implementaciones%20aceptadas-91.4%25-238636?style=for-the-badge)
-![Attempts](https://img.shields.io/badge/Intentos%20conservados-8.6%25-D97706?style=for-the-badge)
-
 </div>
 
-> Las estadísticas representan los archivos almacenados en el
-> repositorio, no la tasa de aceptación de envíos en el juez online.
+> Datos correspondientes al contenido almacenado en el repositorio.
 
 ---
 
@@ -68,19 +65,21 @@ Las implementaciones están separadas según el resultado obtenido en el juez:
 
 ```mermaid
 flowchart TD
-    A["Acepta el Reto · Java"] --> B["Aceptados · 106"]
-    A --> C["Intentos · 10"]
+    A["Acepta el Reto"] --> B["soluciones/"]
 
-    B --> D["Soluciones originales"]
-    B --> E["Implementaciones alternativas"]
+    B --> C["aceptados/<br/>106 implementaciones"]
+    B --> D["intentos/<br/>10 implementaciones"]
 
-    C --> F["TLE"]
-    C --> G["MLE"]
-    C --> H["CE"]
+    C --> E["Originales y variantes"]
+    D --> F["TLE · MLE · CE"]
 
-    style A fill:#e76f00,color:#ffffff,stroke:#e76f00
-    style B fill:#238636,color:#ffffff,stroke:#238636
-    style C fill:#d97706,color:#ffffff,stroke:#d97706
+    classDef root fill:#9a3412,color:#ffffff,stroke:#9a3412
+    classDef accepted fill:#166534,color:#ffffff,stroke:#166534
+    classDef attempts fill:#92400e,color:#ffffff,stroke:#92400e
+
+    class A root
+    class C accepted
+    class D attempts
 ```
 
 ### `soluciones/aceptados`
@@ -102,31 +101,8 @@ Las variantes numeradas como `2`, `3`, etc. representan implementaciones alterna
 
 Contiene implementaciones que no llegaron a ser aceptadas y que se conservan para documentar parte del proceso de resolución y optimización.
 
-Los principales estados utilizados son:
+[Consultar el significado de los estados](#significado-de-los-estados).
 
-| Estado | Significado |
-|:---:|---|
-| `TLE` | Time Limit Exceeded |
-| `MLE` | Memory Limit Exceeded |
-| `CE` | Compilation Error |
-
----
-
-## Enfoque
-
-El objetivo del repositorio no es únicamente almacenar soluciones, sino mantener un registro de la práctica y evolución en:
-
-```text
-Java
-  │
-  ├── Algorithms
-  ├── Data Structures
-  ├── Problem Solving
-  ├── Competitive Programming
-  └── Optimization
-```
-
----
 
 ## Soluciones destacadas
 
@@ -284,7 +260,7 @@ aceptadas**, correspondientes a **98 problemas diferentes**.
 </details>
 ---
 
-# Intentos conservados
+## Intentos conservados
 
 Estos archivos representan implementaciones anteriores que no fueron aceptadas por el juez.
 
@@ -383,24 +359,12 @@ Este repositorio contiene mis propias implementaciones y enlaza a los problemas 
 **Java Full Stack Developer | Application Security | Secure Coding**
 
 [![GitHub](https://img.shields.io/badge/GitHub-lubineitor-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lubineitor)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rubén%20Teijeiro-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rubenteijeiro/)
-
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rub%C3%A9n%20Teijeiro-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rubenteijeiro/)
 
 ---
-
-<div align="center">
 
 **JAVA · ALGORITHMS · DATA STRUCTURES · PROBLEM SOLVING**
 
 [Volver arriba](#acepta-el-reto--java-solutions)
-
-</div>
-
----
-
-<div align="center">
-
-### `JAVA · ALGORITHMS · DATA STRUCTURES · PROBLEM SOLVING`
 
 </div>
