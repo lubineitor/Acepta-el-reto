@@ -9,8 +9,8 @@
 Colección de soluciones en Java para problemas del juez online Acepta el Reto.
 
 ![Java](https://img.shields.io/badge/Java-8-E76F00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Accepted](https://img.shields.io/badge/Soluciones-106-238636?style=for-the-badge)
-![Problems](https://img.shields.io/badge/Problemas-98-2563EB?style=for-the-badge)
+![Accepted](https://img.shields.io/badge/Soluciones-107-238636?style=for-the-badge)
+![Problems](https://img.shields.io/badge/Problemas-99-2563EB?style=for-the-badge)
 ![Attempts](https://img.shields.io/badge/Intentos-10-D97706?style=for-the-badge)
 
 ![Algorithms](https://img.shields.io/badge/Algorithms-334155?style=flat-square)
@@ -51,7 +51,7 @@ y optimización.
 
 | Implementaciones aceptadas | Problemas distintos | Intentos conservados | Archivos Java |
 |:---:|:---:|:---:|:---:|
-| **106** | **98** | **10** | **116** |
+| **107** | **99** | **10** | **117** |
 
 </div>
 
@@ -67,7 +67,7 @@ Las implementaciones están separadas según el resultado obtenido en el juez:
 flowchart TD
     A["Acepta el Reto"] --> B["soluciones/"]
 
-    B --> C["aceptados/<br/>106 implementaciones"]
+    B --> C["aceptados/<br/>107 implementaciones"]
     B --> D["intentos/<br/>10 implementaciones"]
 
     C --> E["Originales y variantes"]
@@ -114,6 +114,7 @@ técnicas de resolución de problemas en Java.
 | [100 · Constante de Kaprekar](https://www.aceptaelreto.com/problem/statement.php?id=100) | Simulación y ordenación | [Ver código](soluciones/aceptados/ConstanteDeKaprekar_100.java) |
 | [107 · Aproximación de Gauss](https://www.aceptaelreto.com/problem/statement.php?id=107) | Criba de Eratóstenes y precálculo | [Ver código](soluciones/aceptados/AproximacionDeGauss_107.java) |
 | [176 · Campo de Minas](https://www.aceptaelreto.com/problem/statement.php?id=176) | Matrices y recorrido de vecinos | [Ver código](soluciones/aceptados/CampoDeMinas_176.java) |
+| [240 · Completa la suma](https://www.aceptaelreto.com/problem/statement.php?id=240) | Ecuaciones diofánticas y aritmética modular | [Ver código](soluciones/aceptados/CompletaLaSuma_240.java) |
 | [300 · Palabras Pentavocálicas](https://www.aceptaelreto.com/problem/statement.php?id=300) | Procesamiento de cadenas | [Ver código](soluciones/aceptados/PalabrasPentavocalicas_300.java) |
 | [600 · Puntos de Silla](https://www.aceptaelreto.com/problem/statement.php?id=600) | Recorrido y búsqueda en matrices | [Ver código](soluciones/aceptados/PuntosDeSilla_600.java) |
 | [754 · Palíndromos ocultos](https://www.aceptaelreto.com/problem/statement.php?id=754) | Conteo de frecuencias | [Ver código](soluciones/aceptados/PalindromosOcultos_754.java) |
@@ -142,8 +143,8 @@ Se conservan porque permiten comparar distintas formas de llegar a una solución
 
 ## Soluciones aceptadas
 
-El repositorio contiene **106 implementaciones clasificadas como
-aceptadas**, correspondientes a **98 problemas diferentes**.
+El repositorio contiene **107 implementaciones clasificadas como
+aceptadas**, correspondientes a **99 problemas diferentes**.
 
 <details>
 <summary><strong>Consultar todas las soluciones aceptadas</strong></summary>
@@ -207,6 +208,7 @@ aceptadas**, correspondientes a **98 problemas diferentes**.
 | 222 | [Serie de potencias](https://www.aceptaelreto.com/problem/statement.php?id=222) | [`SerieDePotencias_222.java`](soluciones/aceptados/SerieDePotencias_222.java) |
 | 225 | [El Otro Hijo de Bonacci](https://www.aceptaelreto.com/problem/statement.php?id=225) | [`ElOtroHijoDeBonacci_225.java`](soluciones/aceptados/ElOtroHijoDeBonacci_225.java) |
 | 238 | [Repartiendo el botín](https://www.aceptaelreto.com/problem/statement.php?id=238) | [`RepartiendoElBotin_238.java`](soluciones/aceptados/RepartiendoElBotin_238.java) |
+| 240 | [Completa la suma](https://www.aceptaelreto.com/problem/statement.php?id=240) | [`CompletaLaSuma_240.java`](soluciones/aceptados/CompletaLaSuma_240.java) |
 | 248 | [Los premios de las tragaperras](https://www.aceptaelreto.com/problem/statement.php?id=248) | [`LosPremiosDeLasTragaperras_248.java`](soluciones/aceptados/LosPremiosDeLasTragaperras_248.java) |
 | 270 | [Me Pillo El Toro](https://www.aceptaelreto.com/problem/statement.php?id=270) | [`MePilloElToro_270.java`](soluciones/aceptados/MePilloElToro_270.java) |
 | 300 | [Palabras Pentavocálicas](https://www.aceptaelreto.com/problem/statement.php?id=300) | [`PalabrasPentavocalicas_300.java`](soluciones/aceptados/PalabrasPentavocalicas_300.java) |
